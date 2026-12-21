@@ -1,7 +1,7 @@
 
 name: Release tagged build
 
-on: 
+on:
   push:
     tags: [ '*' ]
 
